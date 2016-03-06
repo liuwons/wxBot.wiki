@@ -1,1 +1,1 @@
-Welcome to the wxBot wiki!
+## [如何参与](https://github.com/liuwons/wxBot/wiki/How-to-contribute)

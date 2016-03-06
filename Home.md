@@ -1,1 +1,1 @@
-## [如何参与](https://github.com/liuwons/wxBot/wiki/How-to-contribute)
+## [如何帮助项目](https://github.com/liuwons/wxBot/wiki/How-to-contribute)
